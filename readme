@@ -1,0 +1,87 @@
+🧮 Python Calculator
+
+A simple and educational modular calculator project in Python, ideal for studying code organization, functions, modularization, and general good practices.
+This project asks the user for two values, lets them choose an operation, and returns the result.
+
+✨ Features
+
+➕ Addition
+
+➖ Subtraction
+
+✖️ Multiplication
+
+➗ Division
+
+⚠️ Error message for invalid operations
+
+📂 Project Structure
+
+calculadora/
+│
+├── soma.py
+├── subtracao.py
+├── multiplicacao.py
+├── divisao.py
+└── main.py   # (arquivo principal)
+Each operation is placed in its own module, following best practices for code organization and reusability.
+
+🧠 Main Logic (main.py)
+
+import soma
+import divisao
+import subtracao
+import multiplicacao
+
+valor1 = int(input("Informe valor 1:"))
+valor2 = int(input("Informe valor 2:"))
+operacao = input("Escolha a operação (+, -, /, *)")
+
+def calcular(a, b, op):
+    if op == "+":
+        return soma.soma(a, b)
+    elif op == "-":
+        return subtracao.subtracao(a, b)
+    elif op == "/":
+        return divisao.divisao(a, b)
+    elif op == "*":
+        return multiplicacao.multiplicacao(a, b)
+    else:
+        return "Operação inválida! Escolha entre +, -, / ou *."
+
+print(f"O valor calculado é: {calcular(valor1, valor2, operacao)}")
+▶️ How to Run
+
+Make sure you have Python 3+ installed.
+
+Clone this repository
+
+Enter the project folder: cd calculadora-python
+
+Run the main script: python calculadora.py
+
+🧩 Example Usage
+
+Informe valor 1: 10
+Informe valor 2: 5
+Escolha a operação (+, -, /, *): *
+O valor calculado é: 50
+
+🔧 Possible Future Improvements
+
+✔️ Input validation (block letters, handle division by zero, etc.)
+
+✔️ Create a GUI using Tkinter
+
+✔️ Add unit tests (pytest)
+
+✔️ Turn it into an API with Flask or FastAPI
+
+👨‍💻 About This Project
+
+This project was created for study purposes and to demonstrate good programming practices in Python, modular code organization, and handling user input. boas práticas de programação em Python, organização modular e leitura de entrada do usuário.
+
+
+
+
+
